@@ -390,7 +390,7 @@ IBSR is practiced from a stance in which a belief can be observed without being 
 
 ## Operational definitions
 
-<summary>Definitions from Gestalt and person-centered therapy, adapted for LLMs</summary>
+Definitions from Gestalt and person-centered therapy, adapted for LLMs     
 
 **Introspection (human).** Any observation and examination of one's internal experiences, including thoughts, feelings, needs and perceptions. It is an immediate experience, not a retrospective mental observation.
 
