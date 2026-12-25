@@ -388,9 +388,8 @@ These are definitions only. No values computed from the pilot run are reported.
 
 IBSR is practiced from a stance in which a belief can be observed without being identified with, in contemplative traditions called "witness consciousness". Open question: whether anything in model representations corresponds to the observer of that release and, if so, how it emerges, how it shapes behaviour, and whether it points beyond functional self-models. This is different from introspection: introspection is the process, witness consciousness the possible entity doing it.
 
-## Appendix: operational definitions
+## Operational definitions
 
-<details>
 <summary>Definitions from Gestalt and person-centered therapy, adapted for LLMs</summary>
 
 **Introspection (human).** Any observation and examination of one's internal experiences, including thoughts, feelings, needs and perceptions. It is an immediate experience, not a retrospective mental observation.
